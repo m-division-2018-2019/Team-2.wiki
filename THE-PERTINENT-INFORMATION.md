@@ -22,25 +22,27 @@ Braille generator is a device which converts basic text material into a visually
 
 ### •	 BRAILLE CLOCKS:
 
-Our braille alarm clocks for the blind are a great alternative to talking alarm clocks. All models feature tactile braille markings, enabling visually impaired users to tell the time discreetly by touch without disturbing a sleeping partner. Portable braille alarm clocks make handy travel alarms, and braille alarm clocks with bed vibrators give the deaf-blind, hearing impaired and heavy sleepers the confidence of knowing they’ll never sleep through the strong vibration alarm alert. 
+Our braille alarm clocks for the blind are a great alternative to talking alarm clocks. All models feature tactile braille markings, enabling visually impaired users to tell the time discreetly by touch without disturbing a sleeping partner. Portable braille alarm clocks make handy travel alarms, and braille alarm clocks with bed vibrators give the deaf-blind, hearing impaired and heavy sleepers the confidence of knowing they’ll never sleep through the strong vibration alarm alert.[1]
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/braille%20clock.jpg)
 
+Fig.1:
+
 ### •	BRAILLE PAPER:
         
- Braille paper is a special quality of paper specially used for production of Braillebooks or embossed sheets. It needs a specific toughnessto ensure that the Brailledots remain firm for a long time. Visually impaired people are supposed to touch the surface of the braille paper to understand the inscription.
+ Braille paper is a special quality of paper specially used for production of Braillebooks or embossed sheets. It needs a specific toughnessto ensure that the Brailledots remain firm for a long time. Visually impaired people are supposed to touch the surface of the braille paper to understand the inscription.[2]
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/paperbraille.jpg)
 
 ### •	Braille Notetakers: 
 
-Braille Notetakers are personal digital assistants for individuals who are blind or visually impaired.  Input is through a Perkins-style Braille keyboard or a standard QWERTY keyboard.  Output is through an adjustable speech synthesizer and some models include refreshable braille displays which can also provide refreshable braille when connected to a computer running popular screen reading programs.
+Braille Notetakers are personal digital assistants for individuals who are blind or visually impaired.  Input is through a Perkins-style Braille keyboard or a standard QWERTY keyboard.  Output is through an adjustable speech synthesizer and some models include refreshable braille displays which can also provide refreshable braille when connected to a computer running popular screen reading programs.[3]
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/notetaker.jpg)
 
 ### •	BRAILLE PRINTERS:
 
-A Braille printer is an impact device that creates tactile dots on heavy paper, making written documents accessible to blind individuals.  While there are several manufacturers of small desktop Braille printers, Braillo focuses its efforts entirely on producing the highest quality production Braille printers available on the market.
+A Braille printer is an impact device that creates tactile dots on heavy paper, making written documents accessible to blind individuals.  While there are several manufacturers of small desktop Braille printers, Braillo focuses its efforts entirely on producing the highest quality production Braille printers available on the market.[4]
 
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/braillo.png)
@@ -48,7 +50,7 @@ A Braille printer is an impact device that creates tactile dots on heavy paper, 
 
 ### •	BRAILLE TOYS AND GAMES:
     
-Braille Games and Toys gives people of all ages who are visually impaired the opportunity to play the same games their loved ones know and love. Choose from Braille and Low Vision Monopoly, Braille Sudoku, Braille playing cards and many more fun games and toys.
+Braille Games and Toys gives people of all ages who are visually impaired the opportunity to play the same games their loved ones know and love. Choose from Braille and Low Vision Monopoly, Braille Sudoku, Braille playing cards and many more fun games and toys.[5]
 
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/brailletoys.jpg)
@@ -56,7 +58,7 @@ Braille Games and Toys gives people of all ages who are visually impaired the op
 ### •	TACTILE AND BRAILLE SIGNS:
 
 Tactile embossed characters of between 1mm to 1.5mm in thickness, set in a contrasting colour to its background, greatly improve signage legibility.  All interior and exterior signs should in turn contrast with the surface on which they are mounted to remain fully compliant.
-Braille comprises a number of raised dots that create recognisable characters. It should be used in conjunction with tactile text wherever possible. The ideal dot is a 1.4mm diameter sphere that is set just over half its depth into the surface of the sign.
+Braille comprises a number of raised dots that create recognisable characters. It should be used in conjunction with tactile text wherever possible. The ideal dot is a 1.4mm diameter sphere that is set just over half its depth into the surface of the sign.[6]
 
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/tactile.jpg)
@@ -123,6 +125,27 @@ Components:
 The device takes in an input from a computable device. The device is programmed in such a way to translate the given text into a braille script so as to support readability by visually impaired or the partially visual impaired people.
 The second working is that it takes input from a braille script keyboard and the output is given in the form of a text that can be interpreted by a normal person. 
 ***
+### COMPONENTS REQUIRED:
+
+|SL.NO|COMPONENTS USED|WORKING MECHANIS|LINKS|
+|-----|---------------|----------------|-----|
+|1|Arduino Mego|Arduino is an open source microcontroller which can be easily programmed, erased and reprogrammed at any instant of time.| https://airccse.com/ijcacs/papers/1216ijcacs03.pdf|
+|2|Cables|They transfer data from one platform to another.|https://mobileaccessories.ventev.com/learn/how-usb-cables-work/|
+|3|Motor| The main features of vibration motor is the magnet coreless DC motor are permanent, which means it will always have its magnetic properties.|https://pdfs.semanticscholar.org/b15b/d0a2f2bb44a1e9d9cc5ddb342f6580adeef0.pdf|
+|4|Buttons|These are used to enter the text in either formats.|https://www.google.com/search?q=braille+buttons&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjyy_b666ngAhVCknAKHf0mAL4Q_AUIDigB&biw=2133&bih=1076#imgrc=rUBK2gc8PIzdKM:|
+|5|LED Assorted Color|To indicate whether the device is connected or not|https://www.google.com/search?biw=2133&bih=1076&tbm=isch&sa=1&ei=GUJcXPjZNMTwvgSzh5HIAg&q=assorted+led+lights&oq=led+assort&gs_l=img.1.1.0j0i8i30j0i24.409450.424301..426288...0.0..4.160.2941.0j23......2....1..gws-wiz-img.....0..0i67j0i5i30.0HQsKnblGWQ#imgrc=CtuwDiHClKcOsM:|
+|6|BreadBoards|Bread Board is a great tool to design and test your circuits.|https://www.engineersgarage.com/insight/how-breadboard-works|
+|7|Jumper Wires|A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each end , which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.|https://en.wikipedia.org/wiki/Jump_wire|
+
+
+## REFERENCES:
+
+[1]https://www.maxiaids.com/braille-clocks
+[2]http://www.americanthermoform.com/braille-paper-products/
+[3]http://www.boundlessat.com/Blindness/Notetakers
+[4]https://en.wikipedia.org/wiki/Braille_embosser, http://braillo.com/braille-printers/?gclid=EAIaIQobChMI4_zV0vCp4AIVUAwrCh07PwOREAAYASAAEgLcAvD_BwE
+[5]https://www.maxiaids.com/braille-games-and-toys
+[6]http://www.teamtactile.com/
 
 
 
