@@ -6,7 +6,7 @@ Braille is a tactile reading and writing system used by blind and visually impai
 
 ### What is Braille Generator?
 
-	Braille generator is a device which converts basic text material into a visually impaired readable braille script.
+Braille generator is a device which converts basic text material into a visually impaired readable braille script.
 
 ### ADVANTAGES:
 
