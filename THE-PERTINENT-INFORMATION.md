@@ -34,6 +34,13 @@ Our braille alarm clocks for the blind are a great alternative to talking alarm 
 
 Braille Notetakers are personal digital assistants for individuals who are blind or visually impaired.  Input is through a Perkins-style Braille keyboard or a standard QWERTY keyboard.  Output is through an adjustable speech synthesizer and some models include refreshable braille displays which can also provide refreshable braille when connected to a computer running popular screen reading programs.
 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/notetaker.jpg)
+
+### •	BRAILLE PRINTERS:
+
+A Braille printer is an impact device that creates tactile dots on heavy paper, making written documents accessible to blind individuals.  While there are several manufacturers of small desktop Braille printers, Braillo focuses its efforts entirely on producing the highest quality production Braille printers available on the market.
+
+
 
 
 
