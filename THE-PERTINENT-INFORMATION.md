@@ -1,3 +1,5 @@
+# NEED STATEMENTS: BRAILLE GENERATOR
+
 ## INTRODUCTION:
 
 ### What is Braille?
@@ -115,6 +117,13 @@ Components:
 Components:
 
  A board with Braille dots that indicates the message on the signal board.
+
+##BASIC WORKING OF OUR BRAILLE GENERATOR:
+
+The device takes in an input from a computable device. The device is programmed in such a way to translate the given text into a braille script so as to support readability by visually impaired or the partially visual impaired people.
+The second working is that it takes input from a braille script keyboard and the output is given in the form of a text that can be interpreted by a normal person. 
+***
+
 
 
 
