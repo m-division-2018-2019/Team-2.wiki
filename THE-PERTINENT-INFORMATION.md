@@ -49,6 +49,12 @@ A Braille printer is an impact device that creates tactile dots on heavy paper, 
 Braille Games and Toys gives people of all ages who are visually impaired the opportunity to play the same games their loved ones know and love. Choose from Braille and Low Vision Monopoly, Braille Sudoku, Braille playing cards and many more fun games and toys.
 
 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/brailletoys.jpg)
+
+### •	TACTILE AND BRAILLE SIGNS:
+
+Tactile embossed characters of between 1mm to 1.5mm in thickness, set in a contrasting colour to its background, greatly improve signage legibility.  All interior and exterior signs should in turn contrast with the surface on which they are mounted to remain fully compliant.
+Braille comprises a number of raised dots that create recognisable characters. It should be used in conjunction with tactile text wherever possible. The ideal dot is a 1.4mm diameter sphere that is set just over half its depth into the surface of the sign.
 
 
 
