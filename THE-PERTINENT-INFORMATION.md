@@ -28,6 +28,13 @@ Our braille alarm clocks for the blind are a great alternative to talking alarm 
         
  Braille paper is a special quality of paper specially used for production of Braillebooks or embossed sheets. It needs a specific toughnessto ensure that the Brailledots remain firm for a long time. Visually impaired people are supposed to touch the surface of the braille paper to understand the inscription.
 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/paperbraille.jpg)
+
+### •	Braille Notetakers: 
+
+Braille Notetakers are personal digital assistants for individuals who are blind or visually impaired.  Input is through a Perkins-style Braille keyboard or a standard QWERTY keyboard.  Output is through an adjustable speech synthesizer and some models include refreshable braille displays which can also provide refreshable braille when connected to a computer running popular screen reading programs.
+
+
 
 
 
