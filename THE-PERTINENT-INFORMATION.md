@@ -26,7 +26,7 @@ Our braille alarm clocks for the blind are a great alternative to talking alarm 
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/braille%20clock.jpg)
 
-Fig.1:
+Fig.1:https://www.google.com/search?q=braille+clocks&source=lnms&tbm=isch&sa=X&ved=0ahUKEwic4MX78angAhVGwbwKHTedCd8Q_AUIDigB#imgrc=YHq34EyXUrTIuM:
 
 ### •	BRAILLE PAPER:
         
@@ -34,11 +34,15 @@ Fig.1:
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/paperbraille.jpg)
 
+Fig.2:https://www.google.com/search?tbm=isch&sa=1&ei=aEhcXMqsMInq8wXji5nACw&q=braille+paper&oq=braille+paper&gs_l=img.3..0j0i8i30l4j0i24l5.30452.32645..32958...0.0..0.295.2267.0j8j3......1....1..gws-wiz-img.0xKNsQsRmKg#imgrc=W24RBxG-kIXKUM:
+
 ### •	Braille Notetakers: 
 
 Braille Notetakers are personal digital assistants for individuals who are blind or visually impaired.  Input is through a Perkins-style Braille keyboard or a standard QWERTY keyboard.  Output is through an adjustable speech synthesizer and some models include refreshable braille displays which can also provide refreshable braille when connected to a computer running popular screen reading programs.[3]
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/notetaker.jpg)
+
+Fig.3:https://www.google.com/search?tbm=isch&sa=1&ei=jEhcXPKuJ5ji8wW5g7T4Cw&q=braille+notetakers&oq=braille+notetakers&gs_l=img.3..0.18836.22055..22263...0.0..0.241.2705.0j13j2......1....1..gws-wiz-img.......0i67j0i10j0i5i30j0i8i30j0i30j0i24.5EF039TNcyA#imgrc=RV_tSVQAx9Q6wM:
 
 ### •	BRAILLE PRINTERS:
 
@@ -46,6 +50,8 @@ A Braille printer is an impact device that creates tactile dots on heavy paper, 
 
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/braillo.png)
+
+Fig.4:https://www.google.com/search?tbm=isch&sa=1&ei=pUhcXOjfLsKQ8gWd8oHADg&q=braille+printers&oq=braille+printers&gs_l=img.3..0j0i24l6.27283.30396..30800...0.0..0.245.3367.0j15j3......1....1..gws-wiz-img.......0i67j0i10j0i5i30j0i8i30j0i30.f7djgFQgLbM#imgrc=-6p7cuykY6MO3M:
 
 
 ### •	BRAILLE TOYS AND GAMES:
@@ -55,6 +61,8 @@ Braille Games and Toys gives people of all ages who are visually impaired the op
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/brailletoys.jpg)
 
+Fig.5:https://www.google.com/search?tbm=isch&sa=1&ei=x0hcXM_XGIuB8wXb47uACw&q=braille+toys&oq=braille+toys&gs_l=img.3..0j0i24l4.29440.32505..32879...0.0..0.242.2433.0j8j4......1....1..gws-wiz-img.......0i67.Br6B8JBOswE#imgrc=T50qR6-cfVG2FM:
+
 ### •	TACTILE AND BRAILLE SIGNS:
 
 Tactile embossed characters of between 1mm to 1.5mm in thickness, set in a contrasting colour to its background, greatly improve signage legibility.  All interior and exterior signs should in turn contrast with the surface on which they are mounted to remain fully compliant.
@@ -62,6 +70,8 @@ Braille comprises a number of raised dots that create recognisable characters. I
 
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/tactile.jpg)
+
+Fig.6:https://www.google.com/search?tbm=isch&sa=1&ei=7EhcXIWHKoKj8QWtg5XwAQ&q=braille+tactile&oq=braille+tactile&gs_l=img.3..0l2j0i8i30j0i24l3.20111.22833..23106...0.0..0.249.1715.0j8j1......1....1..gws-wiz-img.......0i67j0i30j0i5i30.25PkivQjenU#imgrc=aXyrT7JRTEM9IM:
 
 ## WORKING PRINCIPLES:
 
@@ -141,10 +151,15 @@ The second working is that it takes input from a braille script keyboard and the
 ## REFERENCES:
 
 [1]https://www.maxiaids.com/braille-clocks
+
 [2]http://www.americanthermoform.com/braille-paper-products/
+
 [3]http://www.boundlessat.com/Blindness/Notetakers
+
 [4]https://en.wikipedia.org/wiki/Braille_embosser, http://braillo.com/braille-printers/?gclid=EAIaIQobChMI4_zV0vCp4AIVUAwrCh07PwOREAAYASAAEgLcAvD_BwE
+
 [5]https://www.maxiaids.com/braille-games-and-toys
+
 [6]http://www.teamtactile.com/
 
 
