@@ -57,4 +57,13 @@ Tactile embossed characters of between 1mm to 1.5mm in thickness, set in a contr
 Braille comprises a number of raised dots that create recognisable characters. It should be used in conjunction with tactile text wherever possible. The ideal dot is a 1.4mm diameter sphere that is set just over half its depth into the surface of the sign.
 
 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/tactile.jpg)
+
+## WORKING PRINCIPLES:
+
+### •	BRAILLE CLOCKS:
+              
+  A braille clock is a portable timepiece used by the blind or visually impaired to tell time.[1] It is used by touching the dial and noticing the embossments. Both analog and digital versions are available. The analog versions have a protective glass or crystal cover that is flipped open when time needs to be read and the clock-hands are constructed to not be susceptible to movement at the mere touch of the finger that a blind person uses to observe their positions. In the digital form, the dots (like braille script) keep changing position as time changes. In this case, one must understand the Braille alphabet to read the clock.
+
+
 
