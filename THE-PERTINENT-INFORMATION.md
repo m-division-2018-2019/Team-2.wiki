@@ -16,4 +16,13 @@ Braille generator is a device which converts basic text material into a visually
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/image.png)
 
 
+## EXISTING SOLUTIONS:
+
+### •	 BRAILLE CLOCKS:
+
+Our braille alarm clocks for the blind are a great alternative to talking alarm clocks. All models feature tactile braille markings, enabling visually impaired users to tell the time discreetly by touch without disturbing a sleeping partner. Portable braille alarm clocks make handy travel alarms, and braille alarm clocks with bed vibrators give the deaf-blind, hearing impaired and heavy sleepers the confidence of knowing they’ll never sleep through the strong vibration alarm alert. 
+
+
+
+
 
