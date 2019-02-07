@@ -76,4 +76,46 @@ Braille comprises a number of raised dots that create recognisable characters. I
 |1|PolystireneOr something else, not electrically conductive, on which you can stick shields and arduino card|
 |1|GlueTo stick everything to the box|
 
+### •	BRAILLE PAPER:
+			
+The visually impaired person is supposed to sense the dots punched on the braille sheets, that convey the message to them.
+Components required is high quality paper for production.
+
+
+### •	BRAILLE NOTETAKERS:
+
+ Many note taking devices have word processors, appointment calendars, calculators or clocks, and can do almost everything a computer can do. Some note taking devices have a speech program with braille input and some also feature a refreshable braille display. The note taking devices generally are the size of a book and are easily carried and used by the student.
+
+### •	BRAILLE PRINTERS:
+          
+COMPONENTS:
+•	1× sg-90 servo for the dot punch
+•	1× arduino compatible microcontroler
+•	2× ULN2003 stepper Driver
+•	2× 28BYJ-48 Stepper Motor
+                  
+Basic working:
+                   
+             
+ Braille printers are devices connected to a computer that do the actual embossing of braille onto thick (heavyweight) paper. They work like a regular computer printer does, in that the user can print out letters, reports, and other files from the computer.
+
+### •	BRAILLE TOYS:
+               
+ The BecDot has a colorfully lit surface on which toys equipped with NFC tags (programmed through an app) can be placed. Once the tag is detected, for instance on a toy cow, up to four braille letters appear, formed by lifted pegs: C-O-W. The device also can emit a sound uploaded by the parent or teacher.
+It’s simple, yes — as toys should be for kids this age. Yet it affords blind and partially sighted kids the opportunity to learn the alphabet and identify short words at the same time and in much the same way as sighted children. And with the sounds, lights and the possibility of integration with books and lessons, kids will likely find it plenty of fun.   
+
+Components:
+                  
+ Plastic is the major component in the Braille toys.
+
+### •	TACTILE AND BRAILLE SIGNS:
+	   
+ Braille signs we use the raster bead method of inserting Braille beads which is the preferred method as set out by the National Council for the Blind. Our tactile signs are made from PVC with raised lettering and are suitable for use for partially sighted people or people with learning difficulties.
+
+Components:
+
+ A board with Braille dots that indicates the message on the signal board.
+
+
+
 
