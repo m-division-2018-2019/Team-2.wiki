@@ -39,3 +39,13 @@
 * The device should give a beep sound as message while device is turned on or off.
 * The device must be a simple table setup.
 * The device should be used by typing through fingers.
+
+### 1.2.PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVE (PCC):
+
+|OBJECTIVES|Portable|Beep Notification|Table Setup|Keyboard|Score|
+|----------|--------|-----------------|-----------|--------|-----|
+|Portable|*****|1|1|0|2|
+|Beep Notification|0|*****|0|0|0|
+|Table Setup|0|1|*****|0|1|
+|Keyboard|1|1|1|*****|3|
+
