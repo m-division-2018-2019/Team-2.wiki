@@ -87,3 +87,4 @@ To design a machine that helps visually impaired people, with set of keys ,that 
 
 ## PROBLEM DEFINITION 1.3:
 
+To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1/2 X 1/2 X 1/6 feet,weighing less than 3 kgs and whose price is less than 5000 rupees and should be able to guide us through voice assistance and should be able to read two languages and it should convert braille script through a keyboard to a text and also should be able to communicate with wired and wireless modes.
