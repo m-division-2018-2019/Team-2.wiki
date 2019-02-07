@@ -23,3 +23,19 @@
 |13.Would you read texts of different sizes?|It would be helpful if I could read different sized texts|Establish Functions|
 |14.Would you like to convert braille script through a keyboard to a text?|Yes I would like to have it|Establish Functions|
 |15.Would you always prefer a wired mode of operation?|No. Wireless modes would also be better sometimes|Establish Functions|
+
+### Following is the information obtained through basic research and customer interaction:
+
+|OBSERVATION FROM THE LIT.SURVEY|REQUIREMENTS|
+|-------------------------------|------------|
+|1.The device should be portable|The weight of the device should not exceed 2kgs|
+|2.The device should be able to give a beep sound as a message while device is switched on or off|A small speaker has to be installed in the device|
+|3.The device should be a simple table setup|We have to add a stable stand|
+|4.The device should be used by typing through fingers.|A keyboard must be installed on the device|
+
+### 1.1.LIST OF DESIGN OBJECTIVES:
+
+* The device must be portable.
+* The device should give a beep sound as message while device is turned on or off.
+* The device must be a simple table setup.
+* The device should be used by typing through fingers.
