@@ -66,4 +66,14 @@ Braille comprises a number of raised dots that create recognisable characters. I
   A braille clock is a portable timepiece used by the blind or visually impaired to tell time.[1] It is used by touching the dial and noticing the embossments. Both analog and digital versions are available. The analog versions have a protective glass or crystal cover that is flipped open when time needs to be read and the clock-hands are constructed to not be susceptible to movement at the mere touch of the finger that a blind person uses to observe their positions. In the digital form, the dots (like braille script) keep changing position as time changes. In this case, one must understand the Braille alphabet to read the clock.
 
 
+|QUANTITY|COMPONENT NAME|
+|--------|--------------|
+|4|Stepper motors + shields|
+|1|Arduino Leonardo card|
+|1|Micro-USB Cable|
+|1|Alimentation cableTo power the motors|
+|1|Medium boardFor the box|
+|1|PolystireneOr something else, not electrically conductive, on which you can stick shields and arduino card|
+|1|GlueTo stick everything to the box|
+
 
