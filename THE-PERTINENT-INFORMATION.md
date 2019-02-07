@@ -41,7 +41,12 @@ Braille Notetakers are personal digital assistants for individuals who are blind
 A Braille printer is an impact device that creates tactile dots on heavy paper, making written documents accessible to blind individuals.  While there are several manufacturers of small desktop Braille printers, Braillo focuses its efforts entirely on producing the highest quality production Braille printers available on the market.
 
 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/braillo.png)
 
+
+### •	BRAILLE TOYS AND GAMES:
+    
+Braille Games and Toys gives people of all ages who are visually impaired the opportunity to play the same games their loved ones know and love. Choose from Braille and Low Vision Monopoly, Braille Sudoku, Braille playing cards and many more fun games and toys.
 
 
 
