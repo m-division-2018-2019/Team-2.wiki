@@ -22,6 +22,13 @@ Braille generator is a device which converts basic text material into a visually
 
 Our braille alarm clocks for the blind are a great alternative to talking alarm clocks. All models feature tactile braille markings, enabling visually impaired users to tell the time discreetly by touch without disturbing a sleeping partner. Portable braille alarm clocks make handy travel alarms, and braille alarm clocks with bed vibrators give the deaf-blind, hearing impaired and heavy sleepers the confidence of knowing they’ll never sleep through the strong vibration alarm alert. 
 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/braille%20clock.jpg)
+
+### •	BRAILLE PAPER:
+        
+ Braille paper is a special quality of paper specially used for production of Braillebooks or embossed sheets. It needs a specific toughnessto ensure that the Brailledots remain firm for a long time. Visually impaired people are supposed to touch the surface of the braille paper to understand the inscription.
+
+
 
 
 
