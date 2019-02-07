@@ -28,7 +28,7 @@
 
 |OBSERVATION FROM THE LIT.SURVEY|REQUIREMENTS|
 |-------------------------------|------------|
-|1.The device should be portable|The weight of the device should not exceed 2kgs|
+|1.The device should be portable|The weight of the device should not exceed 3kgs|
 |2.The device should be able to give a beep sound as a message while device is switched on or off|A small speaker has to be installed in the device|
 |3.The device should be a simple table setup|We have to add a stable stand|
 |4.The device should be used by typing through fingers.|A keyboard must be installed on the device|
@@ -48,4 +48,42 @@
 |Beep Notification|0|*****|0|0|0|
 |Table Setup|0|1|*****|0|1|
 |Keyboard|1|1|1|*****|3|
+
+### LIST OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE:
+
+1. Keyboard
+
+2. Portable
+
+3. Table Setup
+
+4. Beep Notification
+
+## PROBLEM DEFINITION 1.1:
+
+To design a machine which helps visually impaired people, with set of keys ,that can be freely movable and also can be mounted on a table.
+
+### 1.3.LIST OF CONSTRAINTS:
+
+1. The size of the machine should be 1/2 x 1/2 x 1/6 feet.
+
+2. The weight of the device should not exceed 3 kgs.
+
+3. The cost of the device should fall below Rs. 5000.
+
+## PROBLEM DEFINITION 1.2:
+
+To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1/2 X 1/2 X 1/6 feet,weighing less than 3 kgs and whose price is less than 5000 rupees.
+
+### LIST OF FUNCTIONS: 
+
+1. The device should guide us with the voice assistance.
+
+2. The device should be able to read two languages.
+
+3. The device should convert braille script through a keyboard to a text.
+
+4.The device should be able to communicate with wired and wireless modes.
+
+## PROBLEM DEFINITION 1.3:
 
