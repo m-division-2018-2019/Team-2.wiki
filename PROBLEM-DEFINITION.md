@@ -16,7 +16,7 @@
 |6. How large would you like the product to be?|1/2 X 1/2 X 1/6 feet| Identify Constraints|
 |7. How much cost would you prefer for the device?|5000 INR|Identify Constraints|
 |8. How much weight would you like the device to be?|Estimated around 2 to 3 kgs| Identify Constraints|
-|9. What quality of material would you prefer?|High quality st low price|Identify Constraints|
+|9. What quality of material would you prefer?|High quality material at low price|Identify Constraints|
 |10.By what time do you need the product to be ready?|Within 2 weeks|Identify Constraints|
 |11.Would you like the device to guide you with voice assistance?|It would be good to have voice assistance.|Establish Functions|
 |12.How many languages you prefer to read?|Two languages with numbers|Establish Functions|
