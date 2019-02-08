@@ -24,6 +24,7 @@
 |14. Would you read texts of different sizes?|It would be helpful if I could read different sized texts|Establish Functions|
 |15. How many lines would you like to read at a time?|One line at a go.|Establish Functions|
 |16. Would you always prefer a wired mode of operation?|No. Wireless modes would also be better sometimes|Establish Functions|
+|17. Would you like to be notified after a line?|Voice assistance can be helpful|Establish functions|
 
 ### Following is the information obtained through basic research and customer interaction:
 
@@ -78,7 +79,7 @@ To design a machine that helps visually impaired people, with set of keys ,that 
 
 ### LIST OF FUNCTIONS: 
 
-1. The device should guide us with the voice assistance.
+1. The device should guide us with the voice assistance after a line ends.
 
 2. The device should be able to read two languages.
 
@@ -88,4 +89,4 @@ To design a machine that helps visually impaired people, with set of keys ,that 
 
 ## PROBLEM DEFINITION 1.3:
 
-To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1 X 3/4 X 1/7 feet,weighing less than 3 kgs and whose price is less than 7000 rupees and should be able to guide the impaired through voice assistance and should be able to read English and it should convert text typed to a braille and also should be able to communicate with wired and wireless modes.
+To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1 X 3/4 X 1/7 feet,weighing less than 3 kgs and whose price is less than 7000 rupees and should be able to guide the impaired through voice assistance and the user should be able to read English and it should convert text typing into a braille and also should be able to communicate with wired and wireless modes.
