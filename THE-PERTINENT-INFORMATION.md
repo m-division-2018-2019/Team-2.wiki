@@ -147,6 +147,7 @@ The second working is that it takes input from a braille script keyboard and the
 |6|BreadBoards|Bread Board is a great tool to design and test your circuits.|https://www.engineersgarage.com/insight/how-breadboard-works|
 |7|Jumper Wires|A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each end , which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.|https://en.wikipedia.org/wiki/Jump_wire|
 
+
 ## ESTIMATED COST:
   
 Estimated cost is around 7000 INR
