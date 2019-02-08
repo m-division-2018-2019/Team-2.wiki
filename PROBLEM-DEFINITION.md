@@ -22,7 +22,7 @@
 |12. How would you like to edit what we mistakenly type?|Backspace, enter key and other basic symbol keys in braille|Establish Objectives|
 |13. How many languages you prefer to read?|English with numbers|Establish Functions|
 |14. Would you read texts of different sizes?|It would be helpful if I could read different sized texts|Establish Functions|
-|15. Would you like to convert braille script through a keyboard to a text?|Yes I would like to have it|Establish Functions|
+|15. How many lines would you like to read at a time?|One line at a go.|Establish Functions|
 |16. Would you always prefer a wired mode of operation?|No. Wireless modes would also be better sometimes|Establish Functions|
 
 ### Following is the information obtained through basic research and customer interaction:
@@ -66,15 +66,15 @@ To design a machine which helps visually impaired people, with set of keys ,that
 
 ### 1.3.LIST OF CONSTRAINTS:
 
-1. The size of the machine should be 1/2 x 1/2 x 1/6 feet.
+1. The size of the machine should be 1 x 3/4 x 1/7 feet.
 
 2. The weight of the device should not exceed 3 kgs.
 
-3. The cost of the device should fall below Rs. 5000.
+3. The cost of the device should fall below Rs.7000.
 
 ## PROBLEM DEFINITION 1.2:
 
-To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1/2 X 1/2 X 1/6 feet,weighing less than 3 kgs and whose price is less than 5000 rupees.
+To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1 X 3/4 X 1/7 feet,weighing less than 3 kgs and whose price is less than 7000 rupees.
 
 ### LIST OF FUNCTIONS: 
 
@@ -82,10 +82,10 @@ To design a machine that helps visually impaired people, with set of keys ,that 
 
 2. The device should be able to read two languages.
 
-3. The device should convert braille script through a keyboard to a text.
+3. The device should convert text file to a braille script of single line.
 
 4.The device should be able to communicate with wired and wireless modes.
 
 ## PROBLEM DEFINITION 1.3:
 
-To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1/2 X 1/2 X 1/6 feet,weighing less than 3 kgs and whose price is less than 5000 rupees and should be able to guide us through voice assistance and should be able to read two languages and it should convert braille script through a keyboard to a text and also should be able to communicate with wired and wireless modes.
+To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1 X 3/4 X 1/7 feet,weighing less than 3 kgs and whose price is less than 7000 rupees and should be able to guide the impaired through voice assistance and should be able to read English and it should convert text typed to a braille and also should be able to communicate with wired and wireless modes.
