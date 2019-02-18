@@ -1,4 +1,4 @@
-# 2.1 Problem defination
+# 2.1 Problem definition
       To design a machine that helps visually impaired people,with set keys,
       that can be easily portable.A user notifying device that can be easily
       mounted on a table,where the size of the machine remains within 1*3/4*1/7
