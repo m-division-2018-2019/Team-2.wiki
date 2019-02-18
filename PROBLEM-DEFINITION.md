@@ -59,7 +59,7 @@
 
 3. Table Setup
 
-4. Beep Notification
+4. User friendly
 
 ## PROBLEM DEFINITION 1.1:
 
