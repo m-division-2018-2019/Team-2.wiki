@@ -46,10 +46,10 @@
 * QWERTY keyboard.
 * Braille keyboard.
 ### Processing
-* CISC Processor.
-* RISC Processor.
-* ASIC Processsor.
-* FPGA Processor.
+* CISC Processor(Complex instruction set computing).
+* RISC Processor(Reduced instruction set computing).
+* ASIC Processsor(Application specified integrated circuit).
+* FPGA Processor(Field programming gate array).
 ### Output
 * Raise of braille dots by motors.
 * Raise of braille dots by 9 pin head technology.
