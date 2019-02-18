@@ -14,6 +14,12 @@
 * Energy-sound,mechanical raise of dots,power indication in terms of light.
 * Material-None.
 * Data-Display of braille buttons,beep sound after  the line ends and when it switches from on and off stages.
+
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/black_box.png)
+
+Fig.1 Black Box representation
+
+
 # 2.3.1 Functions of the system
 * To accept the input through keyboard.
 *  Process the input and convert it to braille pattern.
@@ -38,6 +44,11 @@
 * Convert the braille data to mechanical raise of dots.
 * Beep sound after the line ends.
 * Delete data through a special symbol.
+
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/glass_box.png)
+
+Fig.2 Glass box representation
+
 # 2.4 Means 
 ## Functions.
 ### Input 
