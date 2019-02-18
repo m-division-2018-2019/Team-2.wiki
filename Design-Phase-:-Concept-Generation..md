@@ -66,4 +66,8 @@ Fig.2 Glass box representation
 * Raise of braille dots by 9 pin head technology.
 * Movable braille dots through a conveyer belt.
 * Braille words.
-
+### Notification
+* Beep.
+* Sound.
+* Vibration.
+* Voice message.
