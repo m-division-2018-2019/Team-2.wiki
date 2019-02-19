@@ -12,19 +12,18 @@
 |2. Where shall the device be used from? |Through typing on a keyboard|Establish Objectives|
 |3. What type of device would you choose?A device that is setup on a table or on the hand?|A simple table setup|Establish Objectives|
 |4. Would you like the device to be portable?|Usually I would use it around.So it would be better if it is portable.|Establish Objectives|
-|5. Would  you like to hear a beep message while the devices switches modes between on and off?|A small sound is sufficient|Establish Objectives|
-|6. How would you like the braille keys to be?|The keys must be spaced so that there is less confusion|Establish Objectives|
-|7. How large would you like the product to be?|1 X 3/4 X 1/7 feet| Identify Constraints|
-|8. How much cost would you prefer for the device?|7000 INR|Identify Constraints|
-|9. How much weight would you like the device to be?|Estimated around 2 to 3 kgs| Identify Constraints|
-|10. What quality of material would you prefer?|High quality material at low price|Identify Constraints|
-|11.By what time do you need the product to be ready?|Within 2 weeks|Identify Constraints|
-|12. How would you like to edit what we mistakenly type?|Backspace, enter key and other basic symbol keys in braille|Establish Objectives|
-|13. How many languages you prefer to read?|English with numbers|Establish Functions|
-|14. Would you read texts of different sizes?|It would be helpful if I could read different sized texts|Establish Functions|
-|15. How many lines would you like to read at a time?|One line at a go.|Establish Functions|
-|16. Would you always prefer a wired mode of operation?|No. Wireless modes would also be better sometimes|Establish Functions|
-|17. Would you like to be notified after a line?|Voice assistance can be helpful|Establish functions|
+|5. How would you like the braille keys to be?|The keys must be spaced so that there is less confusion|Establish Objectives|
+|6. How large would you like the product to be?|1 X 3/4 X 1/7 feet| Identify Constraints|
+|7. How much cost would you prefer for the device?|7000 INR|Identify Constraints|
+|8. How much weight would you like the device to be?|Estimated around 2 to 3 kgs| Identify Constraints|
+|9. What quality of material would you prefer?|High quality material at low price|Identify Constraints|
+|10.By what time do you need the product to be ready?|Within 2 weeks|Identify Constraints|
+|11. How would you like to edit what we mistakenly type?|Backspace, enter key and other basic symbol keys in braille|Establish Objectives|
+|12. How many languages you prefer to read?|English with numbers|Establish Functions|
+|13. Would  you like to hear a beep message while the devices switches modes between on and off?|A small sound is sufficient|Establish Functions|
+|14. How many lines would you like to read at a time?|One line at a go.|Establish Functions|
+|15. Would you always prefer a wired mode of operation?|No. Wireless modes would also be better sometimes|Establish Functions|
+|16. Would you like to be notified after a line?|Voice assistance can be helpful|Establish functions|
 
 ### Following is the information obtained through basic research and customer interaction:
 
