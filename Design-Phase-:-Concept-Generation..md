@@ -45,6 +45,8 @@ Fig.1 Black Box representation
 * Beep sound after the line ends.
 * Delete data through a special symbol.
 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/chart.png)
+
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/glass_box.png)
 
 Fig.2 Glass box representation
