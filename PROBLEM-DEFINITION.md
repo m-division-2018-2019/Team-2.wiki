@@ -37,23 +37,23 @@
 
 ### 1.1.LIST OF DESIGN OBJECTIVES:
 
+* The device must be able to efficiently generate braille script.
 * The device must be portable.
 * The device should give a beep sound as message while device is turned on or off.
 * The device must be a simple table setup.
-* The device should be used by typing through fingers.
 
 ### 1.2.PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVE (PCC):
 
-|OBJECTIVES|Portable|Beep Notification|Table Setup|Keyboard|Score|
+|OBJECTIVES|Portable|User friendly|Table Setup|Efficiency|Score|
 |----------|--------|-----------------|-----------|--------|-----|
 |Portable|*****|1|1|0|2|
-|Beep Notification|0|*****|0|0|0|
+|User friendly|0|*****|0|0|0|
 |Table Setup|0|1|*****|0|1|
-|Keyboard|1|1|1|*****|3|
+|Efficiency|1|1|1|*****|3|
 
 ### LIST OF OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE:
 
-1. Keyboard
+1. Efficient
 
 2. Portable
 
@@ -81,12 +81,12 @@ To design a machine that helps visually impaired people, with set of keys ,that 
 
 1. The device should guide us with the voice assistance after a line ends.
 
-2. The device should be able to read two languages.
+2. The device should be able to read one language and numbers(with special characters).
 
-3. The device should convert text file to a braille script of single line.
+3. The device should convert text file to a braille script in single line of four cells.
 
-4.The device should be able to communicate with wired and wireless modes.
+4. The device must indicate line spaces using a set of specific special braille keys.
 
 ## PROBLEM DEFINITION 1.3:
 
-To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1 X 3/4 X 1/7 feet,weighing less than 3 kgs and whose price is less than 7000 rupees and should be able to guide the impaired through voice assistance and the user should be able to read English and it should convert text typing into a braille and also should be able to communicate with wired and wireless modes.
+To design a machine that helps visually impaired people, with set of keys ,that can be easily portable, a user notifying and a device that can be easily mounted on a table; where the size of the machine remains within 1 X 3/4 X 1/7 feet,weighing less than 3 kgs and whose price is less than 7000 rupees and should be able to guide the impaired through voice assistance and the user should be able to read English and numbers.The device should be available for use even in wireless modes.
