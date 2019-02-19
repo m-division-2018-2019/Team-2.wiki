@@ -74,7 +74,7 @@ Fig.2 Glass box representation
 * Raise of braille dots by 9 pin head technology.
 * Movable braille dots through a conveyer belt.
 * Braille words.
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/new.png)
 
-![](https://github.com/m-division-2018-2019/Team-2/blob/master/morphology_chart_2%20.png)
 
 Fig.3 Morphology chart
