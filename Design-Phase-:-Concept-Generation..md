@@ -24,7 +24,7 @@ Fig.1 Black Box representation
 * To accept the input through keyboard.
 *  Process the input and convert it to braille pattern.
 *  Guidance from the voice assistance after the line ends.
-*  Connect through wireless device
+*  Use special braille characters to indicate backspace, new paragraph etc., 
 ## 2.3.2
 ### Input unit
 ### Subfunctions:
@@ -61,13 +61,13 @@ Fig.2 Glass box representation
 * RISC Processor(Reduced instruction set computing).
 * ASIC Processsor(Application specified integrated circuit).
 * FPGA Processor(Field programming gate array).
-### Output
-* Raise of braille dots by motors.
-* Raise of braille dots by 9 pin head technology.
-* Movable braille dots through a conveyer belt.
-* Braille words.
 ### Notification
 * Beep.
 * Sound.
 * Vibration.
 * Voice message.
+### Output
+* Raise of braille dots by motors.
+* Raise of braille dots by 9 pin head technology.
+* Movable braille dots through a conveyer belt.
+* Braille words.
