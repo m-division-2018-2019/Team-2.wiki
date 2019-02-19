@@ -1,3 +1,5 @@
+# DESIGN PHASE:CONCEPT GENERATION
+
 # 2.1 Problem definition
       To design a machine that helps visually impaired people,with set keys,
       that can be easily portable.A user notifying device that can be easily
