@@ -13,7 +13,7 @@
 ### Output
 * Energy-sound,mechanical raise of dots,power indication in terms of light.
 * Material-None.
-* Data-Display of braille buttons,beep sound after  the line ends and when it switches from on and off stages.
+* Data-Displaying of braille button programming,beep sound after  the line ends and when it switches from on and off stages.
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/black_box.png)
 
