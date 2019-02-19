@@ -15,7 +15,7 @@
 |Portable|5|Datum|o|o|o|
 |User Friendly|7|Datum|-|o|-|
 |Table Setup|6|Datum|+|+|o|
-|+ Score|o|+6|+6|+9|
-|- Score|o|-16|-9|-7|
-|Total|o|-10|-3|+2|
+|+ Score|   ||+6|+6|+9|
+|- Score|   ||-16|-9|-7|
+|Total|     ||-10|-3|+2|
 
