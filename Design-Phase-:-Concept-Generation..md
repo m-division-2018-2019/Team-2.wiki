@@ -15,7 +15,7 @@
 * Material-None.
 * Data-Displaying of braille button programming,beep sound after  the line ends and when it switches from on and off stages.
 
-![](https://github.com/m-division-2018-2019/Team-2/blob/master/black_box.png)
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/box.png)
 
 Fig.1 Black Box representation
 
