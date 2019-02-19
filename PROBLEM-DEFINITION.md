@@ -21,7 +21,7 @@
 |11. How would you like to edit what we mistakenly type?|Backspace, enter key and other basic symbol keys in braille|Establish Objectives|
 |12. How many languages you prefer to read?|English with numbers|Establish Functions|
 |13. Would  you like to hear a beep message while the devices switches modes between on and off?|A small sound is sufficient|Establish Functions|
-|14. How many lines would you like to read at a time?|One line at a go.|Establish Functions|
+|14. How many letters would you like to read at a time?|One letter per cell.|Establish Functions|
 |15. Would you always prefer a wired mode of operation?|No. Wireless modes would also be better sometimes|Establish Functions|
 |16. Would you like to be notified after a line?|Voice assistance can be helpful|Establish functions|
 
