@@ -46,6 +46,44 @@ The Best Concept selected is Design Idea 1.
 ## Identified list of subsystems
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/Document1%20-%20Word%2021_02_2019%2015_50_14.png)
 
+## Interaction details between the subsystems.
+## Input system.
+| | |Notification|Braille generation|Indication|
+|-|-|------------|------------------|----------|
+|Input system|Material|No|No|No|No|
+| |Energy|Yes|Yes|Yes|
+| |Data|Yes|Yes|Yes|
+| |Spatial|No|Yes|No|
+### Notification System:
+* Energy:There is flow of electrical energy from the battery to the notifying unit which is used to produce light as a power indication and a beep sound for notification.
+* Data:The data which notifies this unit to produce a beep sound after the end of each last letter on the braille display and the one which indicates the power mode of the system.
+### Braille generators.
+* Energy:Electrical energy from the batteries is used to operate the motors.
+* Data:The input data is sent to the processor and is converted to a braille pattern.
+* Spatial:Motion of braille buttons in a single degree of freedom.
+### Indication system.
+* Energy:Electrical energy from the batteries is used to operate the motors.
+* Data:The input data is sent to the processor and is converted to a braille pattern.
+* Spatial:Motion of braille buttons in a single degree of freedom.
+## Notification system:
+| | |Input system|Braille generation|Indication|
+|-|-|------------|------------------|----------|
+|Notification system|Material|No|No|No|No|
+| |Energy|Yes|No|Yes|
+| |Data|Yes|Yes|Yes|
+| |Spatial|No|No|No|
+### Input system:
+* Energy:Electrical energy is converted to light and sound energy during notification.
+* Data:Data which controls the switching action of the LED lights and the speakers.
+### Braille generation:
+* Data:Data from the processor about the notification is sent to the notification unit producing the required beep sound.
+### Indication system:
+* Data:Data from the processor about the notification is sent to the notification unit producing the required beep sound.
+
+
+
+
+
 
 
 
