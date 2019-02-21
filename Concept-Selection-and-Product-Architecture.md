@@ -44,48 +44,37 @@ The Best Concept selected is Design Idea 1.
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/Screenshot%20(3).png)
 
 ## Identified list of subsystems
+ * Input: *Keyboard
+          *Data transfer cables
+          *Wireless keyboard
+ * Notification: *Speaker
+                 *LED light
+ * Braille generation: *Processor
+                       *Solenoid motors
+                       *Braille pins
+ * Indication: *Braille pin patterns                      
+
+## Functional tree vs component hierarchy:
+
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/new_chart.png) 
+
+vs 
+
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/Document1%20-%20Word%2021_02_2019%2015_50_14.png)
 
-## Interaction details between the subsystems.
-## Input system.
-| | |Notification|Braille generation|Indication|
-|-|-|------------|------------------|----------|
-|Input system|Material|No|No|No|No|
-| |Energy|Yes|Yes|Yes|
-| |Data|Yes|Yes|Yes|
-| |Spatial|No|Yes|No|
-### Notification System:
-* Energy:There is flow of electrical energy from the battery to the notifying unit which is used to produce light as a power indication and a beep sound for notification.
-* Data:The data which notifies this unit to produce a beep sound after the end of each last letter on the braille display and the one which indicates the power mode of the system.
-### Braille generation.
-* Energy:Electrical energy from the batteries is used to operate the motors.
-* Data:The input data is sent to the processor and is converted to a braille pattern.
-* Spatial:Motion of braille buttons in a single degree of freedom.
-### Indication system.
-* Energy:Electrical energy from the batteries is used to operate the motors.
-* Data:The input data is sent to the processor and is converted to a braille pattern.
-* Spatial:Motion of braille buttons in a single degree of freedom.
-## Notification system:
-| | |Input system|Braille generation|Indication|
-|-|-|------------|------------------|----------|
-|Notification system|Material|No|No|No|No|
-| |Energy|Yes|No|Yes|
-| |Data|Yes|Yes|Yes|
-| |Spatial|No|No|No|
-### Input system:
-* Energy:Electrical energy is converted to light and sound energy during notification.
-* Data:Data which controls the switching action of the LED lights and the speakers.
-### Braille generation:
-* Data:Data from the processor about the notification is sent to the notification unit producing the required beep sound.
-### Indication system:
-* Data:Data from the processor about the notification is sent to the notification unit producing the required beep sound.
-
-
-
-
-
-
-
-
-
+|System name|Interaction details|
+|-----------|-------------------------|
+|Input system|* The input is given by a wired keyboard or a wireless keyboard|
+|             |* Data is collected and is transferred to the subsequent subsystems|
+|Notification system|* The notifiers used are speakers and LED lights|
+|   |* The speaker and the led light are powered by a battery that can also be recharged.|
+| |* The beep sound for line notification and the led for switch on are powered when required|
+|Braille Generation system|* The processor receives the data that is provided by the cables|
+| |* The data would be stored in the registers of the processor in the form of ASCII values|
+| |* The ASCII values are further processed by the processor and are converted into braille patterns as programmed by us|
+| |* Solenoid motors are used and are connected on the processor board,so as to raise the braille pins to create a pattern|
+| |* The message is sensed by the visually impaired on touching the pattern on the board|
+|Indication system|* Whenever there is a need of error correction, the backspace is used in the keyboard|
+| |* New line, space, special characters also require different braille patterns|
+| |* This sends data signals to the processor that form various patterns that indicate special characters,backspace,enter key,space etc.,|
 
