@@ -44,15 +44,11 @@ The Best Concept selected is Design Idea 1.
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/Screenshot%20(3).png)
 
 ## Identified list of subsystems
- * Input: * Keyboard
-          * Data transfer cables
-          * Wireless keyboard
- * Notification: * Speaker
-                 * LED light
- * Braille generation: * Processor
-                       * Solenoid motors
-                       * Braille pins
- * Indication: * Braille pin patterns                      
+
+ * Input: Keyboard,Data transfer cables,Wireless keyboard
+ * Notification: Speaker,LED light
+ * Braille generation: Processor,Solenoid motors,Braille pins
+ * Indication: Braille pin patterns                      
 
 ## Functional tree vs component hierarchy:
 
