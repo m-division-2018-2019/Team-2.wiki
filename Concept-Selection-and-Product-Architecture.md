@@ -20,12 +20,10 @@
 |Total|     ||-10|-3|-16|
 
 ## Justification:
+ Design 1 is considered as datum due to the standard materials used in its manufacture.
+ 
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Efficient|0|It is considered as datum|
-| |Portable|0|It is considered as datum|
-| |User friendly|0|It is considered as datum|
-| |Table Setup|0|It is considered as datum|
 |2|Efficient|-9|Because if lighter damage is caused to the product,there is a possibility of fluid leakage.|
 | |Portable|0|The device and the datum are almost of the same size and weight.|
 | |User friendly|-7|The device is not user friendly as  the fluid in the device may fail anytime|
