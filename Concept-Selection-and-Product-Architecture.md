@@ -11,13 +11,13 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Efficient|9|Datum|-|-|+|
+|Efficient|9|Datum|-|-|-|
 |Portable|5|Datum|o|o|o|
 |User Friendly|7|Datum|-|o|-|
 |Table Setup|6|Datum|+|+|o|
-|+ Score|   ||+6|+6|+9|
-|- Score|   ||-16|-9|-7|
-|Total|     ||-10|-3|+2|
+|+ Score|   ||+6|+6|0|
+|- Score|   ||-16|-9|-16|
+|Total|     ||-10|-3|-16|
 
 ## Justification:
 |Design Idea No.|Objective|Score given|Justification|
@@ -33,6 +33,13 @@
 |3|Efficient|-9|It runs on a small motor, the efficiency would decrease.|
 | |Portable|0|The datum and this device both use motors as a powering unit and hence would be almost of same sizes.|
 | |User friendly|0|User friendly like the datum as motors are used in both the cases and the devices work compatibly the same.|
+| |Table Setup|+6|As this device consists of small motors and of different architecture than that of datum and other designs.|
+|4|Efficient|-9|As it uses the conveyer belt so it is less efficient than the datum.|
+| |Portable|0|Due to the conveyer belt it becomes quit difficult and is not easy for portable.|
+| |User Friendly|-7|To go to the next line always it has to be reset.|
+| |Table Setup|0|As it uses conveyer belt it is easy to place on the table.|
+
+The Best Concept selected is Design Idea 1.
 
 
 
