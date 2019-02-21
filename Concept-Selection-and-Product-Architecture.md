@@ -26,16 +26,16 @@
 |---------------|---------|-----------|-------------|
 |2|Efficient|-9|Because if lighter damage is caused to the product,there is a possibility of fluid leakage.|
 | |Portable|0|The device and the datum are almost of the same size and weight.|
-| |User friendly|-7|The device is not user friendly as  the fluid in the device may fail anytime|
+| |User friendly|-7|The device is not user friendly as the fluid in the device may fail functioning anytime.|
 | |Table setup|+6|The  device architecture is different than the datum itself. Hence it can be easily mounted on a table.|
 |3|Efficient|-9|It runs on a small motor, the efficiency would decrease.|
 | |Portable|0|The datum and this device both use motors as a powering unit and hence would be almost of same sizes.|
 | |User friendly|0|User friendly like the datum as motors are used in both the cases and the devices work compatibly the same.|
 | |Table Setup|+6|As this device consists of small motors and of different architecture than that of datum and other designs.|
-|4|Efficient|-9|As it uses the conveyer belt so it is less efficient than the datum.|
-| |Portable|0|Due to the conveyer belt it becomes quit difficult and is not easy for portable.|
+|4|Efficient|-9|As it uses the conveyer belt that is powered by a single motor,it is less efficient than the datum. It also uses an extra link that has to clip in to keep the pins intact.|
+| |Portable|0|Due to the conveyer belt it becomes quite large and is not easy for portability.|
 | |User Friendly|-7|To go to the next line always it has to be reset.|
-| |Table Setup|0|As it uses conveyer belt it is easy to place on the table.|
+| |Table Setup|0|As it uses conveyer belt it is easy to place on the table and the bit large setup helps for the stability.|
 
 The Best Concept selected is Design Idea 1.
 
