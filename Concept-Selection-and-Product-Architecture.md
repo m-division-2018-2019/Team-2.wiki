@@ -41,6 +41,12 @@
 
 The Best Concept selected is Design Idea 1.
 
+## Clustering of sub-function and functions 
+
+
+## Identified list of subsystems
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/Document1%20-%20Word%2021_02_2019%2015_50_14.png)
+
 
 
 
