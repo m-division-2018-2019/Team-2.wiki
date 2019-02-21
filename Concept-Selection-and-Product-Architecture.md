@@ -57,7 +57,7 @@ The Best Concept selected is Design Idea 1.
 ### Notification System:
 * Energy:There is flow of electrical energy from the battery to the notifying unit which is used to produce light as a power indication and a beep sound for notification.
 * Data:The data which notifies this unit to produce a beep sound after the end of each last letter on the braille display and the one which indicates the power mode of the system.
-### Braille generators.
+### Braille generation.
 * Energy:Electrical energy from the batteries is used to operate the motors.
 * Data:The input data is sent to the processor and is converted to a braille pattern.
 * Spatial:Motion of braille buttons in a single degree of freedom.
