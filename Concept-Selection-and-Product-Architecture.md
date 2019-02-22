@@ -1,4 +1,4 @@
-## Assigning weightage for the stated Objectives:
+## Assigning weightage for the stated finalized Objectives:
 
 |Objectives|Weightage|
 |----------|---------|
