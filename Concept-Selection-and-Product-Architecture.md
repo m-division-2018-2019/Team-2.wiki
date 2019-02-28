@@ -58,6 +58,36 @@ vs
 
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/Document1%20-%20Word%2021_02_2019%2015_50_14.png)
 
+## Interaction details between the subsystems.
+## Input system.
+| | |Notification|Braille generation|Indication|
+|-|-|------------|------------------|----------|
+|Input system|Material|No|No|No|
+| |Energy|Yes|Yes|Yes|
+| |Data|Yes|Yes|Yes|
+| |Spatial|No|Yes|No|
+## Notification system.
+| | |Indication|Braille generation|Indication|
+|-|-|------------|------------------|----------|
+|Notification system|Material|No|No|No|
+| |Energy|Yes|No|Yes|
+| |Data|Yes|Yes|Yes|
+| |Spatial|No|No|Yes|
+## Braille generation system.
+| | |Input|Notification|Indication|
+|-|-|------------|------------------|----------|
+|Braille generation system|Material|No|No|No|
+| |Energy|Yes|No|Yes|
+| |Data|Yes|Yes|Yes|
+| |Spatial|Yes|No|Yes|| 
+## Indication system.
+| | |Input|Notification|Indication|
+|-|-|------------|------------------|----------|
+|Indication system|Material|No|No|No|
+| |Energy|Yes|No|Yes|
+| |Data|Yes|No|Yes|
+| |Spatial|No|No|No|
+
 |System name|Interaction details|
 |-----------|-------------------------|
 |Input system|* The input is given by a wired keyboard or a wireless keyboard|
@@ -73,11 +103,6 @@ vs
 |Indication system|* Whenever there is a need of error correction, the backspace is used in the keyboard|
 | |* New line, space, special characters also require different braille patterns|
 | |* This sends data signals to the processor that form various patterns that indicate special characters,backspace,enter key,space etc.,|
-## Input system.
-| | |Notification|Braille generation|Indication|
-|-|-|------------|------------------|----------|
-|Input system|Material|No|No|No|
-| |Energy|Yes|Yes|Yes|
-| |Data|Yes|Yes|Yes|
-| |Spatial|No|Yes|No|
+
+
 
