@@ -103,6 +103,10 @@ vs
 |Indication system|* Whenever there is a need of error correction, the backspace is used in the keyboard|
 | |* New line, space, special characters also require different braille patterns|
 | |* This sends data signals to the processor that form various patterns that indicate special characters,backspace,enter key,space etc.,|
+.
+.
 
+Finalized Design
+![](![whatsapp image 2019-03-05 at 8 40 11 am](https://user-images.githubusercontent.com/47137921/53779487-4e829a80-3f26-11e9-867f-19669a2e5cc2.jpeg))
 
 
