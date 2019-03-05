@@ -55,8 +55,8 @@ The Best Concept selected is Design Idea 1.
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/Screenshot%20(19).png)
 
 vs 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/Screenshot%20(18).png)
 
-![](https://github.com/m-division-2018-2019/Team-2/blob/master/Document1%20-%20Word%2021_02_2019%2015_50_14.png)
 
 ## Interaction details between the subsystems.
 ## Input system.
