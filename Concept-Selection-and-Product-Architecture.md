@@ -52,7 +52,7 @@ The Best Concept selected is Design Idea 1.
 
 ## Functional tree vs component hierarchy:
 
-![](https://github.com/m-division-2018-2019/Team-2/blob/master/new_chart.png) 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/Screenshot%20(19).png)
 
 vs 
 
