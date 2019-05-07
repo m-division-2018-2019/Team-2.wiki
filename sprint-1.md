@@ -8,5 +8,6 @@ Here solenoids are connected as shown in the figure below.When the arduino is sw
 ### Program to produce braille pattern
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/Untitled%20Diagram%20(2).png)
 ### Program to produce a beep sound after a word ends
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/Untitled%20Diagram%20(3).png)
 
 
