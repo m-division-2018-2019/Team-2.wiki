@@ -5,5 +5,6 @@ We use 6 solenoids which are integrated to produce the required braille pattern.
 Here the solenoids are powered to produce the required braille pattern according to the program given to it.
 ## Built subsystem image
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/IMG-20190507-WA0015.jpg)
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/IMG-20190507-WA0004.jpg)
 
 
