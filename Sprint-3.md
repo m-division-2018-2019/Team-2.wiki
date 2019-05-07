@@ -10,6 +10,8 @@ Solenoids are placed correctly through the 6 holes and the circuit connections a
 
 ## Built subsystem Image
 
+![](https://github.com/m-division-2018-2019/Team-2/blob/master/IMG-20190507-WA0014.jpg)
+
 ![](https://github.com/m-division-2018-2019/Team-2/blob/master/IMG-20190507-WA0005.jpg)
 
 
